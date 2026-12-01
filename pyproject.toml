@@ -9,7 +9,7 @@ description = "Lossless and visually-lossless compression of acquisition data (e
 readme = { file = "README.md", content-type = "text/markdown" }
 license = { file = "LICENSE" }
 authors = [
-    { name = "Lars B. Rollik", email = "lars@rollik.me" },
+    { name = "Lars B. Rollik", email = "code@rollik.me" },
 ]
 requires-python = ">=3.12"
 dependencies = [

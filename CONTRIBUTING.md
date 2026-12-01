@@ -53,4 +53,4 @@ The `commit-msg` hooks run automatically on every commit:
 
 ## Questions
 
-Open an issue or email lars@rollik.me.
+Open an issue or email code@rollik.me.
